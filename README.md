@@ -10,7 +10,6 @@
 <h1 align="center">Github Stats</h1>
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=hamidrezae&show_icons=true&locale=en" width='45%'  alt="hamidrezae" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=hamidrezae&" width='45%'  />
 </div>
 <br>
 <h1 align="center">Languages and Tools</h1>
